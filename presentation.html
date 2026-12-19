@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DEENION — Presentation</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  html, body { height: 100%; margin: 0; overflow: hidden; background: #020617; }
+  body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .slide {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 4rem 6rem 5rem;
+    opacity: 0; visibility: hidden; transform: translateX(24px);
+    transition: opacity .5s ease, transform .5s ease, visibility 0s linear .5s;
+  }
+  .slide.active { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+  .slide.past { transform: translateX(-24px); }
+  .gold-text { background: linear-gradient(90deg,#f5d77a,#d4a937); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .bg-glow { background: radial-gradient(ellipse at top, rgba(16,185,129,.18), transparent 60%), radial-gradient(ellipse at bottom right, rgba(212,169,55,.10), transparent 55%); }
+  .card { background: rgba(15,23,42,.7); border: 1px solid rgba(212,169,55,.25); border-radius: 1.25rem; }
+</style>
+</head>
+<body class="text-slate-100">
+<div class="fixed inset-0 bg-gradient-to-br from-slate-950 via-emerald-950 to-slate-950"></div>
+<div class="fixed inset-0 bg-glow pointer-events-none"></div>
+
+<main id="deck" class="relative w-full h-full">
+
+  <!-- 1. Title -->
+  <section class="slide active" data-slide="1">
+    <iframe id="bgFrame" data-src="https://deenion-app.onrender.com/" title="Live background"
+      class="absolute inset-0 w-full h-full opacity-30 pointer-events-none blur-sm border-0" tabindex="-1" aria-hidden="true"></iframe>
+    <div class="absolute inset-0 bg-slate-950/60 pointer-events-none"></div>
+    <div class="relative text-center max-w-6xl">
+      <p class="text-2xl tracking-[0.4em] text-emerald-300 mb-6">☪ &nbsp;WELCOME TO</p>
+      <h1 class="text-9xl font-extrabold tracking-tight gold-text">DEENION</h1>
+      <div class="mx-auto my-8 h-1 w-40 rounded bg-gradient-to-r from-emerald-400 to-amber-400"></div>
+      <p class="text-5xl font-semibold leading-tight text-slate-100">Real-Time Multiplayer<br/>Islamic Knowledge Party Game</p>
+    </div>
+  </section>
+
+  <!-- 2. Problem -->
+  <section class="slide" data-slide="2">
+    <div class="max-w-5xl text-center">
+      <p class="text-2xl tracking-[0.3em] text-amber-400 mb-6">THE PROBLEM</p>
+      <h2 class="text-7xl font-extrabold leading-tight">Learning Islamic knowledge often feels <span class="gold-text">passive</span> or <span class="gold-text">solo</span>.</h2>
+      <div class="mt-14 grid grid-cols-3 gap-8 text-3xl">
+        <div class="card p-8">📖<p class="mt-3">Long, dry reading</p></div>
+        <div class="card p-8">🧍<p class="mt-3">Studied alone</p></div>
+        <div class="card p-8">😴<p class="mt-3">Hard to stay engaged</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Solution -->
+  <section class="slide" data-slide="3">
+    <div class="max-w-6xl text-center">
+      <p class="text-2xl tracking-[0.3em] text-amber-400 mb-6">THE SOLUTION</p>
+      <h2 class="text-7xl font-extrabold leading-tight mb-14">Learn <span class="gold-text">together</span>, in real time.</h2>
+      <div class="grid grid-cols-3 gap-8">
+        <div class="card p-10"><div class="text-6xl mb-4">🎮</div><h3 class="text-4xl font-bold text-emerald-300">Live Rooms</h3><p class="text-2xl text-slate-300 mt-3">Play with friends and family</p></div>
+        <div class="card p-10"><div class="text-6xl mb-4">💎</div><h3 class="text-4xl font-bold text-emerald-300">Rarity Scoring</h3><p class="text-2xl text-slate-300 mt-3">Rare answers earn more</p></div>
+        <div class="card p-10"><div class="text-6xl mb-4">💡</div><h3 class="text-4xl font-bold text-emerald-300">Bite-Sized Insights</h3><p class="text-2xl text-slate-300 mt-3">Learn something every round</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Live Demo -->
+  <section class="slide" data-slide="4">
+    <div class="flex items-center justify-between w-full max-w-6xl mb-4">
+      <div>
+        <p class="text-xl tracking-[0.3em] text-amber-400">LIVE DEMO</p>
+        <h2 class="text-5xl font-extrabold">Try <span class="gold-text">DEENION</span> now</h2>
+      </div>
+      <a href="https://deenion-app.onrender.com/" target="_blank" rel="noopener noreferrer"
+         class="pointer-events-auto text-lg px-5 py-2 rounded-full border border-amber-400/60 text-amber-300 hover:bg-amber-400 hover:text-slate-900 transition">Open Live App ↗</a>
+    </div>
+    <div class="pointer-events-auto flex flex-col rounded-3xl overflow-hidden border border-amber-400/30 shadow-2xl shadow-emerald-900/50 bg-slate-900"
+         style="width:min(1000px, 90vw); height:min(66vh, 640px);">
+      <div class="flex items-center gap-2 px-4 py-3 bg-slate-800 border-b border-slate-700">
+        <span class="w-3 h-3 rounded-full bg-red-400"></span><span class="w-3 h-3 rounded-full bg-amber-400"></span><span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+        <div class="ml-4 flex-1 text-center text-sm text-slate-300 bg-slate-900 rounded-md py-1">deenion-app.onrender.com</div>
+      </div>
+      <iframe id="demoFrame" data-src="https://deenion-app.onrender.com/" title="DEENION live app"
+        class="w-full flex-1 border-0 bg-white pointer-events-auto" allow="clipboard-write; fullscreen"></iframe>
+    </div>
+    <p class="mt-3 text-sm text-slate-400">First load may take a few seconds while the server wakes up.</p>
+  </section>
+
+  <!-- 5. Features -->
+  <section class="slide" data-slide="5">
+    <div class="max-w-6xl w-full text-center">
+      <p class="text-2xl tracking-[0.3em] text-amber-400 mb-6">KEY FEATURES</p>
+      <h2 class="text-7xl font-extrabold mb-12">Built for <span class="gold-text">play</span>.</h2>
+      <div class="grid grid-cols-2 gap-8 text-left">
+        <div class="card p-8 flex items-center gap-6"><span class="text-6xl">🔄</span><div><h3 class="text-4xl font-bold text-emerald-300">Multiplayer Sync</h3><p class="text-2xl text-slate-300">Everyone, same round, instantly</p></div></div>
+        <div class="card p-8 flex items-center gap-6"><span class="text-6xl">💎</span><div><h3 class="text-4xl font-bold text-emerald-300">Rarity Scoring</h3><p class="text-2xl text-slate-300">Unique answers score higher</p></div></div>
+        <div class="card p-8 flex items-center gap-6"><span class="text-6xl">🧘</span><div><h3 class="text-4xl font-bold text-emerald-300">Solo Mode</h3><p class="text-2xl text-slate-300">Practice at your own pace</p></div></div>
+        <div class="card p-8 flex items-center gap-6"><span class="text-6xl">📱</span><div><h3 class="text-4xl font-bold text-emerald-300">Mobile-First Intro</h3><p class="text-2xl text-slate-300">Smooth onboarding on any phone</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Tech Stack -->
+  <section class="slide" data-slide="6">
+    <div class="max-w-6xl w-full text-center">
+      <p class="text-2xl tracking-[0.3em] text-amber-400 mb-6">TECH STACK</p>
+      <h2 class="text-7xl font-extrabold mb-12">Modern &amp; <span class="gold-text">real-time</span>.</h2>
+      <div class="grid grid-cols-2 gap-10 text-left">
+        <div class="card p-8">
+          <h3 class="text-3xl font-bold text-emerald-300 mb-5">Frontend</h3>
+          <div class="flex flex-wrap gap-3 text-2xl">
+            <span class="px-4 py-2 rounded-full bg-emerald-900/60 border border-emerald-400/30">React 18</span>
+            <span class="px-4 py-2 rounded-full bg-emerald-900/60 border border-emerald-400/30">TypeScript</span>
+            <span class="px-4 py-2 rounded-full bg-emerald-900/60 border border-emerald-400/30">Vite</span>
+            <span class="px-4 py-2 rounded-full bg-emerald-900/60 border border-emerald-400/30">Tailwind CSS</span>
+            <span class="px-4 py-2 rounded-full bg-emerald-900/60 border border-emerald-400/30">Lucide React</span>
+          </div>
+        </div>
+        <div class="card p-8">
+          <h3 class="text-3xl font-bold text-amber-300 mb-5">Backend &amp; Deploy</h3>
+          <div class="flex flex-wrap gap-3 text-2xl">
+            <span class="px-4 py-2 rounded-full bg-amber-900/30 border border-amber-400/30">Node.js</span>
+            <span class="px-4 py-2 rounded-full bg-amber-900/30 border border-amber-400/30">Express</span>
+            <span class="px-4 py-2 rounded-full bg-amber-900/30 border border-amber-400/30">Socket.IO</span>
+            <span class="px-4 py-2 rounded-full bg-amber-900/30 border border-amber-400/30">Zod</span>
+            <span class="px-4 py-2 rounded-full bg-amber-900/30 border border-amber-400/30">Render</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Next & Closing -->
+  <section class="slide" data-slide="7">
+    <div class="max-w-6xl w-full text-center">
+      <p class="text-2xl tracking-[0.3em] text-amber-400 mb-6">WHAT'S NEXT</p>
+      <h2 class="text-6xl font-extrabold mb-10">Growing the <span class="gold-text">community</span>.</h2>
+      <div class="grid grid-cols-3 gap-8 mb-14 text-2xl">
+        <div class="card p-8"><div class="text-5xl mb-3">📚</div>More question packs &amp; topics</div>
+        <div class="card p-8"><div class="text-5xl mb-3">🏆</div>Leaderboards &amp; achievements</div>
+        <div class="card p-8"><div class="text-5xl mb-3">🌍</div>More languages</div>
+      </div>
+      <h3 class="text-8xl font-extrabold gold-text">Jazakum Allahu Khayran</h3>
+      <p class="mt-5 text-4xl text-slate-200">Thank you!</p>
+      <p class="mt-3 text-2xl text-emerald-300">deenion-app.onrender.com</p>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<div class="fixed bottom-0 inset-x-0 z-50 flex items-center justify-between px-8 py-4 text-sm text-slate-400 pointer-events-none">
+  <span class="tracking-widest text-amber-400/80 font-semibold">DEENION</span>
+  <span id="hint">← → to navigate</span>
+  <span id="counter" class="tabular-nums">1 / 7</span>
+</div>
+<div class="fixed bottom-0 left-0 h-1 bg-gradient-to-r from-emerald-400 to-amber-400 z-50 transition-all duration-500" id="progress"></div>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const counter = document.getElementById('counter');
+  const progress = document.getElementById('progress');
+  let current = 0;
+
+  function loadFrame(f) { if (f && !f.src) f.src = f.dataset.src; }
+
+  function show(n) {
+    current = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach((s, i) => {
+      s.classList.toggle('active', i === current);
+      s.classList.toggle('past', i < current);
+    });
+    counter.textContent = (current + 1) + ' / ' + slides.length;
+    progress.style.width = ((current + 1) / slides.length * 100) + '%';
+    // Lazy-load iframes so the demo starts fresh when reached
+    if (current === 0) loadFrame(document.getElementById('bgFrame'));
+    if (current >= 2 && current <= 4) loadFrame(document.getElementById('demoFrame'));
+    if (document.activeElement && document.activeElement.tagName === 'IFRAME') document.activeElement.blur();
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); show(current + 1); }
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); show(current - 1); }
+    else if (e.key === 'Home') show(0);
+    else if (e.key === 'End') show(slides.length - 1);
+  });
+
+  show(0);
+</script>
+</body>
+</html>
