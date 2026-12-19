@@ -1,6 +1,6 @@
 import type { AcceptedAnswer, Question } from '../data/questions.js';
 
-export type AnswerMatch=AcceptedAnswer&{matchedVia:'exact'|'fuzzy'};
+export type AnswerMatch=AcceptedAnswer&{matchedVia:'exact'|'fuzzy'|'llm'};
 
 export function normalizeAnswer(value:string):string{
  let normalized=value.toLocaleLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}\s-]/gu,' ').replace(/[\s-]+/g,' ').trim();
